@@ -1,6 +1,6 @@
 # Swiss Antifragility
 
-> **Built gradually. Rooted locally. Meant to last.**
+**Built gradually. Rooted locally. Meant to last.**
 
 Swiss Antifragility is an open knowledge project dedicated to understanding why Switzerland has developed some of the world's most resilient institutions.
 
